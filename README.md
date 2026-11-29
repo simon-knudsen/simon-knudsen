@@ -5,7 +5,7 @@
 📍 Horsens, Denmark<br/>
 📩 **Contact:** [LinkedIn](https://linkedin.com/in/simonknudsen)
 
-# 💻 Tech Stack
+# ⚙️ Tech Stack
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
 ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
