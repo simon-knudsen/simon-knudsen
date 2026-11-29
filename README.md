@@ -30,7 +30,7 @@
 
 **Problem:** Deploying applications manually was time-consuming and error-prone, with no consistent process for building, deploying, and running applications.
 
-**Technologies used:** `Docker` · `Kubernetes` · `AWS`
+**Technologies used:** `Jenkins` · `Docker` · `Kubernetes` · `AWS`
 
 Built a Jenkins pipeline that takes a Java application from a Git commit
 to running pods on Kubernetes (AWS EKS) in about 30 seconds, with no manual steps.
