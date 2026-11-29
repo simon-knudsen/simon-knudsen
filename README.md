@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Simon!
-👩🏻‍💻 Cloud DevOps Engineer sharing about my journey and learnings in tech<br/>
-👩🏻‍🎓 Studied DevOps through Bootcamp and AWS/Azure Certifications<br/>
+👨‍💻 Cloud DevOps Engineer sharing about my journey and learnings in tech<br/>
+👨‍🎓 Studied DevOps through Bootcamp and AWS/Azure Certifications<br/>
 💭 Currently learning about Ansible and Prometheus!<br/>
 📍 Horsens, Denmark<br/>
 📩 **Contact:** [LinkedIn](https://linkedin.com/in/simonknudsen)
@@ -26,24 +26,21 @@
 
 # 💻 Projects
 
-### [CI/CD Pipeline Automation →](./aws-eks-jenkins)
+### [CI/CD Pipeline Automation →](https://github.com/simon-knudsen/aws-eks-jenkins)
 
-**Problem:** every new server was set up by hand, so no two ended up configured the same.
+**Problem:** Deploying applications manually was time-consuming and error-prone, with no consistent process for building, deploying, and running applications.
 
 **Technologies used:** `Docker` · `Kubernetes` · `AWS`
 
-Roles that take a fresh Ubuntu machine and set it up with Docker and sensible
-login security, the same way every time. The SSH settings live in their own file
-so it's easy to see what's being changed, and passwords and keys go in
-ansible-vault for security purposes.
+Built a Jenkins pipeline that takes a Java application from a Git commit
+to running pods on Kubernetes (AWS EKS) in about 30 seconds, with no manual steps.
 
-### [AWS Infrastructure with Terraform →](./terraform-aws-infrastructure/README.md)
+### [AWS Infrastructure with Terraform →](https://github.com/simon-knudsen/terraform-automate-aws-infrastructure)
 
-**Problem:** setting up dev and staging by hand meant they never quite matched.
+**Problem:** Provisioning AWS infrastructure manually was repetitive, error-prone, and made it difficult to maintain consistent environments.
 
 **Technologies used:** `Terraform` · `AWS` · `VPC` · `IAM` · `S3`
 
-Reusable modules so dev and staging come from the same code instead of being
-set up by hand, so they end up the same every time. The one difference I left in
-on purpose: staging runs a NAT gateway and dev doesn't, since there's no point
-paying for traffic dev never sends.
+Wrote Terraform code that builds a complete AWS environment with one command
+and no manual setup. It goes from an empty account to a VPC with networking
+and an EC2 server running a Docker container.
