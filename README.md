@@ -2,8 +2,8 @@
 👩🏻‍💻 Cloud DevOps Engineer sharing about my journey and learnings in tech<br/>
 👩🏻‍🎓 Studied DevOps through Bootcamp and AWS/Azure Certifications<br/>
 💭 Currently learning about Ansible and Prometheus!<br/>
-📍 Horsens, Denmark
-**Contact:** [GitHub](https://github.com/simonknudsen) · [LinkedIn](https://linkedin.com/in/simonknudsen)
+📍 Horsens, Denmark<br/>
+📩 **Contact:** [LinkedIn](https://linkedin.com/in/simonknudsen)
 
 # 💻 Tech Stack
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -24,7 +24,18 @@
 ![](https://github-readme-stats.vercel.app/api?username=simon-knudsen&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://github-profile-trophy.vercel.app/?username=simon-knudsen&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-# Projects
+# 💻 Projects
+
+### [CI/CD Pipeline Automation →](./aws-eks-jenkins)
+
+**Problem:** every new server was set up by hand, so no two ended up configured the same.
+
+**Technologies used:** `Docker` · `Kubernetes` · `AWS`
+
+Roles that take a fresh Ubuntu machine and set it up with Docker and sensible
+login security, the same way every time. The SSH settings live in their own file
+so it's easy to see what's being changed, and passwords and keys go in
+ansible-vault for security purposes.
 
 ### [AWS Infrastructure with Terraform →](./terraform-aws-infrastructure/README.md)
 
@@ -36,14 +47,3 @@ Reusable modules so dev and staging come from the same code instead of being
 set up by hand, so they end up the same every time. The one difference I left in
 on purpose: staging runs a NAT gateway and dev doesn't, since there's no point
 paying for traffic dev never sends.
-
-### [Server Configuration with Ansible →](./ansible-config-automation/README.md)
-
-**Problem:** every new server was set up by hand, so no two ended up configured the same.
-
-**Technologies used:** `Ansible` · `Linux` · `Docker` · `Nginx`
-
-Roles that take a fresh Ubuntu machine and set it up with Docker and sensible
-login security, the same way every time. The SSH settings live in their own file
-so it's easy to see what's being changed, and passwords and keys go in
-ansible-vault for security purposes.
