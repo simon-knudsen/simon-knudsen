@@ -22,8 +22,8 @@
 
 # 💻 Featured Projects
 
-### [Automated CI/CD pipelines for Kubernetes deployments on AWS EKS →](https://github.com/simon-knudsen/aws-eks-jenkins)
+### [CI/CD Pipeline for Kubernetes Deployments on AWS EKS →](https://github.com/simon-knudsen/aws-eks-jenkins)
 
-### [Automated AWS infrastructure provisioning and CI/CD pipelines with Terraform →](https://github.com/simon-knudsen/terraform-automate-aws-infrastructure)
+### [AWS Infrastructure Provisioning with Terraform →](https://github.com/simon-knudsen/terraform-automate-aws-infrastructure)
 
-### [Automated server configuration with Ansible and Jenkins →](https://github.com/simon-knudsen/ansible-jenkins-java-maven-app)
+### [Server Configuration with Ansible and Jenkins →](https://github.com/simon-knudsen/ansible-jenkins-java-maven-app)
